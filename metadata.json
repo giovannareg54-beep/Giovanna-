@@ -1,0 +1,6 @@
+{
+  "name": "Moto UI",
+  "description": "A replica of the original Motorola Moto G stock Android home screen from 2019, featuring the iconic circular clock widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
